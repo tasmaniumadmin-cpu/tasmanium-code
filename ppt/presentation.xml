@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<p:presentation xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/package2006/relationships" xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main">
+  <p:sldIdLst>
+    <p:sldId id="1" r:id="rId1"/>
+    <p:sldId id="2" r:id="rId2"/>
+    <p:sldId id="3" r:id="rId3"/>
+    <p:sldId id="4" r:id="rId4"/>
+    <p:sldId id="5" r:id="rId5"/>
+    <p:sldId id="6" r:id="rId6"/>
+    <p:sldId id="7" r:id="rId7"/>
+    <p:sldId id="8" r:id="rId8"/>
+    <p:sldId id="9" r:id="rId9"/>
+    <p:sldId id="10" r:id="rId10"/>
+  </p:sldIdLst>
+  <p:slideLst>
+    <!-- Slide 1: Title -->
+    <p:slide id="1" r:id="rId11">
+      <p:cSld>
+        <p:tmpLst>
+          <p:extLst>
+            <p:ext uri="{05A20621-9861-48E3-9749-432773DD8A75}">
+              <p:offClrSchemeLst>
+                <a:masterClrMapping lng="0">
+                  <a:masterColorMapping/>
+                </a:masterClrMapping>
+              </p:extLst>
+            </p:ext>
+          </p:extLst>
+        </p:tmpLst>
+        <p:sldSz cx="0" cy="0" type="screen" sz="4096000000"/>
+        <p:sld }
+      </p:cSld>
+    </p:slide>
+    <!-- Slide 2: Problem -->
+    <p:slide id="2" r:id="rId12">
+      <p:cSld>
+        <p:spTree>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="1" name="Title 1"/>
+              <p:cNvSpPr/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:ln/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr/>
+              <a:lstStyle/>
+              <a:p>
+                <a:r>
+                  <a:t>Problem</a:t>
+                </a:r>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+        </p:cSld>
+      </p:cSld>
+    </p:slide>
+    <!-- Slide 3: Solution -->
+    <p:slide id="3" r:id="rId13">
+      <p:cSld>
+        <p:spTree>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="2" name="Title 1"/>
+              <p:cNvSpPr/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:ln/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr/>
+              <a:lstStyle/>
+              <a:p>
+                <a:r>
+                  <a:t>Solution</a:t>
+                </a:r>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+        </p:cSld>
+      </p:cSld>
+    </p:slide>
+    <!-- Slide 4: Market Opportunity -->
+    <p:slide id="4" r:id="rId14">
+      <p:cSld>
+        <p:spTree>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="3" name="Title 1"/>
+              <p:cNvSpPr/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:ln/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr/>
+              <a:lstStyle/>
+              <a:p>
+                <a:r>
+                  <a:t>Market Opportunity</a:t>
+                </a:r>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+        </p:cSld>
+      </p:cSld>
+    </p:slide>
+    <!-- Slide 5: Product -->
+    <p:slide id="5" r:id="rId15">
+      <p:cSld>
+        <p:spTree>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="4" name="Title 1"/>
+              <p:cNvSpPr/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:ln/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr/>
+              <a:lstStyle/>
+              <a:p>
+                <a:r>
+                  <a:t>Product</a:t>
+                </a:r>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+        </p:cSld>
+      </p:cSld>
+    </p:slide>
+    <!-- Slide 6: Business Model -->
+    <p:slide id="6" r:id="rId16">
+      <p:cSld>
+        <p:spTree>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="5" name="Title 1"/>
+              <p:cNvSpPr/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:ln/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr/>
+              <a:lstStyle/>
+              <a:p>
+                <a:r>
+                  <a:t>Business Model</a:t>
+                </a:r>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+        </p:cSld>
+      </p:cSld>
+    </p:slide>
+    <!-- Slide 7: Traction -->
+    <p:slide id="7" r:id="rId17">
+      <p:cSld>
+        <p:spTree>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="6" name="Title 1"/>
+              <p:cNvSpPr/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:ln/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr/>
+              <a:lstStyle/>
+              <a:p>
+                <a:r>
+                  <a:t>Traction</a:t>
+                </a:r>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+        </p:cSld>
+      </p:cSld>
+    </p:slide>
+    <!-- Slide 8: Team -->
+    <p:slide id="8" r:id="rId18">
+      <p:cSld>
+        <p:spTree>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="7" name="Title 1"/>
+              <p:cNvSpPr/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:ln/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr/>
+              <a:lstStyle/>
+              <a:p>
+                <a:r>
+                  <a:t>Team</a:t>
+                </a:r>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+        </p:cSld>
+      </p:cSld>
+    </p:slide>
+    <!-- Slide 9: Financials -->
+    <p:slide id="9" r:id="rId19">
+      <p:cSld>
+        <p:spTree>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="8" name="Title 1"/>
+              <p:cNvSpPr/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:ln/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr/>
+              <a:lstStyle/>
+              <a:p>
+                <a:r>
+                  <a:t>Financials</a:t>
+                </a:r>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+        </p:cSld>
+      </p:cSld>
+    </p:slide>
+    <!-- Slide 10: Ask/Next Steps -->
+    <p:slide id="10" r:id="rId20">
+      <p:cSld>
+        <p:spTree>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="9" name="Title 1"/>
+              <p:cNvSpPr/>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr>
+              <a:ln/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr/>
+              <a:lstStyle/>
+              <a:p>
+                <a:r>
+                  <a:t>Ask/Next Steps</a:t>
+                </a:r>
+              </p:txBody>
+          </p:sp>
+        </p:cSld>
+      </p:cSld>
+    </p:slide>
+  </p:slideLst>
+  <p:NotesMaster>
+    <p:cSld>
+      <p:spTree>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="100" name="Note Text"/>
+            <p:cNvSpPr/>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr/>
+          <p:txBody>
+            <a:bodyPr/>
+            <a:lstStyle/>
+            <a:p>
+              <a:r>
+                <a:t/>
+              </a:r>
+            </p:txBody>
+          </p:spTx>
+        </p:sp>
+      </p:spTree>
+    </p:cSld>
+  </p:NotesMaster>
+  <p:SlideMaster>
+    <p:cSld>
+      <p:spTree>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="1" name="Title 1"/>
+            <p:cNvSpPr/>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr/>
+          <p:txBody>
+            <a:bodyPr/>
+            <a:lstStyle/>
+            <a:p>
+              <a:r>
+                <a:t/>
+              </a:r>
+            </p:txBody>
+          </p:spTx>
+        </p:sp>
+      </p:spTree>
+    </p:cSld>
+  </p:SlideMaster>
+  <p:themeUrl r:id="rId5">theme/theme1.xml</p:themeUrl>
+</p:presentation>
